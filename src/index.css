@@ -1,0 +1,18 @@
+#dashboard {
+  height: screen;
+  background: linear-gradient(to bottom right, indigo, purple, pink, gray);
+  position: relative;
+  display: flex;
+  overflow: hidden;
+}
+::-webkit-scrollbar {
+  background: linear-gradient(to bottom, black, purple, #de8291);
+  width: 0.5rem;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#d2d2dd, #de8299);
+  border-radius: 0.9rem;
+}
+.scroll {
+  scrollbar-width: none; 
+}

@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+* {
+  transition: all 0.4s ease-out;
+  scroll-behavior: smooth;
+}
